@@ -22,7 +22,7 @@ const HeroSection = () => {
           {/* Left Content */}
           <div className="lg:w-1/2 z-10 pt-20 lg:pt-0">
             <h1 className="text-5xl md:text-6xl lg:text-7xl font-display text-primary-foreground mb-6 animate-fade-up">
-              Dr. Rajesh Kumar
+              Dr. Majred
             </h1>
             <h2 className="text-2xl md:text-3xl font-display text-primary-foreground/90 mb-6 animate-fade-up-delayed">
               Consultant Pulmonologist
@@ -48,35 +48,35 @@ const HeroSection = () => {
               <div className="w-80 h-80 md:w-96 md:h-96 lg:w-[450px] lg:h-[450px] mx-auto rounded-full overflow-hidden border-4 border-primary-foreground/20 shadow-2xl animate-scale-in">
                 <img 
                   src={doctorImage} 
-                  alt="Dr. Rajesh Kumar" 
+                  alt="Dr. Majred" 
                   className="w-full h-full object-cover object-top"
                 />
               </div>
             </div>
 
-            {/* Floating Tags */}
-            <div className="absolute top-10 right-0 md:right-10 lg:right-0 floating-tag flex items-center gap-2 animate-float">
+            {/* Floating Tags - Positioned over and left of image */}
+            <div className="absolute top-16 left-4 md:left-8 lg:left-4 floating-tag flex items-center gap-2 animate-float z-20">
               <div className="w-8 h-8 bg-primary/10 rounded-full flex items-center justify-center">
                 <Activity className="w-4 h-4 text-primary" />
               </div>
               <span className="font-medium text-sm">Airway Disease</span>
             </div>
 
-            <div className="absolute top-1/3 -right-4 md:right-0 floating-tag flex items-center gap-2 animate-float-delayed">
+            <div className="absolute top-1/3 left-0 md:left-4 lg:left-0 floating-tag flex items-center gap-2 animate-float-delayed z-20">
               <div className="w-8 h-8 bg-primary/10 rounded-full flex items-center justify-center">
                 <Heart className="w-4 h-4 text-primary" />
               </div>
               <span className="font-medium text-sm">Sleep Medicine</span>
             </div>
 
-            <div className="absolute bottom-1/3 -left-4 md:left-0 lg:-left-8 floating-tag flex items-center gap-2 animate-float-delayed-2">
+            <div className="absolute bottom-1/3 left-4 md:left-8 lg:left-4 floating-tag flex items-center gap-2 animate-float-delayed-2 z-20">
               <div className="w-8 h-8 bg-primary/10 rounded-full flex items-center justify-center">
                 <Stethoscope className="w-4 h-4 text-primary" />
               </div>
               <span className="font-medium text-sm">Pulmonary Fibrosis</span>
             </div>
 
-            <div className="absolute bottom-20 right-10 floating-tag flex items-center gap-2 animate-float-delayed-3">
+            <div className="absolute bottom-24 left-0 md:left-4 lg:left-0 floating-tag flex items-center gap-2 animate-float-delayed-3 z-20">
               <div className="w-8 h-8 bg-primary/10 rounded-full flex items-center justify-center">
                 <Syringe className="w-4 h-4 text-primary" />
               </div>

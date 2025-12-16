@@ -11,18 +11,18 @@ const ContactSection = () => {
               Get in Touch
             </h3>
             <div className="space-y-4">
-              <a href="tel:+919876543210" className="flex items-center gap-3 text-primary-foreground/80 hover:text-primary-foreground transition-colors group">
+              <a href="tel:+919591170784" className="flex items-center gap-3 text-primary-foreground/80 hover:text-primary-foreground transition-colors group">
                 <div className="w-10 h-10 rounded-full bg-primary-foreground/10 flex items-center justify-center group-hover:bg-primary-foreground/20 transition-colors">
                   <Phone className="w-5 h-5" />
                 </div>
-                <span>+91 98765 43210</span>
+                <span>+91 95911 70784</span>
               </a>
               
-              <a href="mailto:dr.rajesh@example.com" className="flex items-center gap-3 text-primary-foreground/80 hover:text-primary-foreground transition-colors group">
+              <a href="mailto:dr.majred@example.com" className="flex items-center gap-3 text-primary-foreground/80 hover:text-primary-foreground transition-colors group">
                 <div className="w-10 h-10 rounded-full bg-primary-foreground/10 flex items-center justify-center group-hover:bg-primary-foreground/20 transition-colors">
                   <Mail className="w-5 h-5" />
                 </div>
-                <span>dr.rajesh@example.com</span>
+                <span>dr.majred@example.com</span>
               </a>
               
               <div className="flex items-center gap-3 text-primary-foreground/80">
@@ -85,7 +85,7 @@ const ContactSection = () => {
         {/* Copyright */}
         <div className="mt-12 pt-8 border-t border-primary-foreground/20 text-center">
           <p className="text-primary-foreground/60 text-sm">
-            © {new Date().getFullYear()} Dr. Rajesh Kumar. All rights reserved.
+            © {new Date().getFullYear()} Dr. Majred. All rights reserved.
           </p>
         </div>
       </div>
