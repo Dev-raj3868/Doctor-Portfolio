@@ -25,7 +25,7 @@ const AboutSection = () => {
               <div className="relative overflow-hidden rounded-lg shadow-xl">
                 <img 
                   src={doctorImage} 
-                  alt="Dr. Rajesh Kumar" 
+                  alt="Dr. Majred" 
                   className="w-full h-auto object-cover transition-transform duration-500 hover:scale-105"
                 />
               </div>
@@ -44,8 +44,8 @@ const AboutSection = () => {
             </p>
             
             <p className="text-muted-foreground leading-relaxed mb-8">
-              Dr. Rajesh Kumar's special expertise lies in interventional pulmonology, airway 
-              disease, pulmonary fibrosis and sleep medicine. Dr. Rajesh's approach to medicine is 
+              Dr. Majred's special expertise lies in interventional pulmonology, airway 
+              disease, pulmonary fibrosis and sleep medicine. Dr. Majred's approach to medicine is 
               evidence based and he actively seeks to stay abreast of the latest advancements in 
               his field. He is especially skilled at Interventional Pulmonology and has trained 
               in advanced airway and pleural procedures such as: Thoracoscopy, EBUS 
