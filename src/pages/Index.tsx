@@ -2,9 +2,14 @@ import Navbar from "@/components/Navbar";
 import HeroSection from "@/components/HeroSection";
 import AboutSection from "@/components/AboutSection";
 import ServicesSection from "@/components/ServicesSection";
-import AppointmentSection from "@/components/AppointmentSection";
+import ConditionsSection from "@/components/ConditionsSection";
+import WhyChooseSection from "@/components/WhyChooseSection";
+import LocationSection from "@/components/LocationSection";
+import TestimonialsSection from "@/components/TestimonialsSection";
+import FAQSection from "@/components/FAQSection";
 import ContactFormSection from "@/components/ContactFormSection";
-import ContactSection from "@/components/ContactSection";
+import CTASection from "@/components/CTASection";
+import Footer from "@/components/Footer";
 
 const Index = () => {
   return (
@@ -13,9 +18,14 @@ const Index = () => {
       <HeroSection />
       <AboutSection />
       <ServicesSection />
-      <AppointmentSection />
+      <ConditionsSection />
+      <WhyChooseSection />
+      <LocationSection />
+      <TestimonialsSection />
+      <FAQSection />
       <ContactFormSection />
-      <ContactSection />
+      <CTASection />
+      <Footer />
     </main>
   );
 };

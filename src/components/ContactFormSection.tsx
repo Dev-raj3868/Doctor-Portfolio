@@ -1,14 +1,14 @@
 import { useState } from "react";
-import { Send, User, Mail, Phone, MessageSquare } from "lucide-react";
+import { Send, User, Phone, MessageSquare, Calendar } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
 
 const ContactFormSection = () => {
   const { toast } = useToast();
   const [formData, setFormData] = useState({
     name: "",
-    email: "",
     phone: "",
-    message: "",
+    symptoms: "",
+    preferredDate: "",
   });
   const [isSubmitting, setIsSubmitting] = useState(false);
 
@@ -27,10 +27,10 @@ const ContactFormSection = () => {
 
     toast({
       title: "Appointment Request Sent!",
-      description: "We'll get back to you shortly to confirm your appointment.",
+      description: "We'll contact you shortly to confirm your appointment with Dr. Majeed Pasha.",
     });
 
-    setFormData({ name: "", email: "", phone: "", message: "" });
+    setFormData({ name: "", phone: "", symptoms: "", preferredDate: "" });
     setIsSubmitting(false);
   };
 
@@ -38,10 +38,10 @@ const ContactFormSection = () => {
     <section id="contact" className="py-20 lg:py-32 bg-muted/30">
       <div className="container mx-auto px-4">
         <div className="text-center mb-12">
-          <h2 className="section-title text-gradient">Request an Appointment</h2>
-          <p className="text-muted-foreground max-w-2xl mx-auto">
+          <h2 className="section-title text-gradient">Book an Appointment</h2>
+          <p className="text-muted-foreground max-w-2xl mx-auto mt-4">
             Fill out the form below and our team will contact you to schedule
-            your appointment with Dr. Majred.
+            your appointment with Dr. Majeed Pasha.
           </p>
         </div>
 
@@ -57,7 +57,7 @@ const ContactFormSection = () => {
                   htmlFor="name"
                   className="block text-sm font-medium text-foreground mb-2"
                 >
-                  Full Name
+                  Full Name *
                 </label>
                 <div className="relative">
                   <User className="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-muted-foreground group-focus-within:text-primary transition-colors" />
@@ -69,77 +69,74 @@ const ContactFormSection = () => {
                     onChange={handleChange}
                     required
                     className="w-full pl-12 pr-4 py-3 bg-background border border-border rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary transition-all"
-                    placeholder="John Doe"
+                    placeholder="Your Name"
                   />
                 </div>
               </div>
 
-              {/* Email Field */}
+              {/* Phone Field */}
               <div className="relative group">
                 <label
-                  htmlFor="email"
+                  htmlFor="phone"
                   className="block text-sm font-medium text-foreground mb-2"
                 >
-                  Email Address
+                  Phone Number *
                 </label>
                 <div className="relative">
-                  <Mail className="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-muted-foreground group-focus-within:text-primary transition-colors" />
+                  <Phone className="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-muted-foreground group-focus-within:text-primary transition-colors" />
                   <input
-                    type="email"
-                    id="email"
-                    name="email"
-                    value={formData.email}
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    value={formData.phone}
                     onChange={handleChange}
                     required
                     className="w-full pl-12 pr-4 py-3 bg-background border border-border rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary transition-all"
-                    placeholder="john@example.com"
+                    placeholder="+91 98765 43210"
                   />
                 </div>
               </div>
             </div>
 
-            {/* Phone Field */}
+            {/* Preferred Date Field */}
             <div className="relative group mb-6">
               <label
-                htmlFor="phone"
+                htmlFor="preferredDate"
                 className="block text-sm font-medium text-foreground mb-2"
               >
-                Phone Number
+                Preferred Date
               </label>
               <div className="relative">
-                <Phone className="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-muted-foreground group-focus-within:text-primary transition-colors" />
+                <Calendar className="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-muted-foreground group-focus-within:text-primary transition-colors" />
                 <input
-                  type="tel"
-                  id="phone"
-                  name="phone"
-                  value={formData.phone}
+                  type="date"
+                  id="preferredDate"
+                  name="preferredDate"
+                  value={formData.preferredDate}
                   onChange={handleChange}
-                  required
                   className="w-full pl-12 pr-4 py-3 bg-background border border-border rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary transition-all"
-                  placeholder="+91 98765 43210"
                 />
               </div>
             </div>
 
-            {/* Message Field */}
+            {/* Symptoms Field */}
             <div className="relative group mb-8">
               <label
-                htmlFor="message"
+                htmlFor="symptoms"
                 className="block text-sm font-medium text-foreground mb-2"
               >
-                Message
+                Symptoms / Reason for Visit
               </label>
               <div className="relative">
                 <MessageSquare className="absolute left-4 top-4 w-5 h-5 text-muted-foreground group-focus-within:text-primary transition-colors" />
                 <textarea
-                  id="message"
-                  name="message"
-                  value={formData.message}
+                  id="symptoms"
+                  name="symptoms"
+                  value={formData.symptoms}
                   onChange={handleChange}
-                  required
                   rows={4}
                   className="w-full pl-12 pr-4 py-3 bg-background border border-border rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary transition-all resize-none"
-                  placeholder="Tell us about your health concerns or preferred appointment time..."
+                  placeholder="Briefly describe your symptoms or reason for consultation..."
                 />
               </div>
             </div>
@@ -155,10 +152,14 @@ const ContactFormSection = () => {
               ) : (
                 <>
                   <Send className="w-5 h-5" />
-                  Send Appointment Request
+                  Request Appointment
                 </>
               )}
             </button>
+
+            <p className="text-center text-sm text-muted-foreground mt-4">
+              We'll call you back within 24 hours to confirm your appointment.
+            </p>
           </form>
         </div>
       </div>
