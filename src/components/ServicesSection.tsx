@@ -1,62 +1,96 @@
-import { Stethoscope, Wind, Heart, Moon, Thermometer, Bug } from "lucide-react";
+import { 
+  Stethoscope, 
+  Wind, 
+  Moon, 
+  Thermometer, 
+  Bug, 
+  Cigarette, 
+  HeartPulse, 
+  Droplets,
+  Activity,
+  Waves
+} from "lucide-react";
 
 const services = [
   {
-    icon: Stethoscope,
-    title: "Interventional Pulmonology",
-    description: "Experience top-tier respiratory care with our Interventional Pulmonology services. We offer minimally invasive procedures to diagnose and treat complex lung conditions.",
-  },
-  {
     icon: Wind,
-    title: "Airway Diseases",
-    description: "We are committed to providing comprehensive care for patients suffering from airway diseases such as asthma, chronic obstructive pulmonary disease (COPD), and bronchitis.",
+    title: "Asthma Care",
+    description: "Comprehensive diagnosis and management of asthma with personalized treatment plans, inhaler techniques, and trigger identification.",
   },
   {
-    icon: Heart,
-    title: "Pulmonary Fibrosis",
-    description: "We offer specialized care for patients with pulmonary fibrosis, a chronic and progressive lung disease that causes scarring of lung tissue.",
+    icon: Waves,
+    title: "COPD Care",
+    description: "Expert management of Chronic Obstructive Pulmonary Disease including bronchitis and emphysema with pulmonary rehabilitation.",
+  },
+  {
+    icon: Stethoscope,
+    title: "Chronic Cough Evaluation",
+    description: "Thorough evaluation and treatment of persistent cough, identifying underlying causes and providing effective solutions.",
   },
   {
     icon: Moon,
-    title: "Sleep Medicine",
-    description: "We are dedicated to diagnosing and treating sleep disorders to help you achieve restful and restorative sleep using cutting-edge diagnostic tools.",
+    title: "Sleep Apnea & CPAP Clinic",
+    description: "Complete sleep disorder diagnosis with polysomnography, CPAP titration, and ongoing therapy management.",
   },
   {
     icon: Thermometer,
-    title: "Pneumonia",
-    description: "We provide thorough and effective treatment for pneumonia, a serious lung infection that can cause significant health complications if not promptly addressed.",
+    title: "Respiratory Infections & Pneumonia",
+    description: "Prompt diagnosis and treatment of pneumonia, bronchitis, and other respiratory infections with evidence-based protocols.",
   },
   {
     icon: Bug,
-    title: "Tuberculosis",
-    description: "We are dedicated to providing comprehensive and effective treatment for tuberculosis (TB), a serious bacterial infection that primarily affects the lungs.",
+    title: "TB & Post-TB Lung Disease",
+    description: "Comprehensive tuberculosis management including MDR-TB and post-tuberculosis lung complications.",
+  },
+  {
+    icon: HeartPulse,
+    title: "Allergy / Wheeze / Bronchitis",
+    description: "Expert treatment of allergic respiratory conditions, wheezing disorders, and acute/chronic bronchitis.",
+  },
+  {
+    icon: Droplets,
+    title: "Pleural Disease (Effusion)",
+    description: "Diagnosis and management of pleural effusions with thoracentesis and medical thoracoscopy.",
+  },
+  {
+    icon: Activity,
+    title: "ICU / Critical Care Pulmonology",
+    description: "Advanced critical care for respiratory failure, ARDS, and complex pulmonary emergencies.",
+  },
+  {
+    icon: Cigarette,
+    title: "Smoking-related Lung Disease",
+    description: "Smoking cessation support and treatment of smoking-related conditions including lung cancer screening.",
   },
 ];
 
 const ServicesSection = () => {
+  const scrollToContact = () => {
+    document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" });
+  };
+
   return (
     <section id="services" className="py-20 lg:py-32 bg-muted/50">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
-          <h2 className="section-title mb-4">
-            Providing Best Treatment For
-          </h2>
-          <p className="section-subtitle max-w-2xl mx-auto">
-            Comprehensive pulmonology care with advanced diagnostic and treatment options
+          <h2 className="section-title mb-4">Our Services</h2>
+          <p className="section-subtitle max-w-3xl mx-auto">
+            Comprehensive respiratory care, critical care, and sleep medicine services 
+            with advanced diagnostic and treatment options
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
           {services.map((service, index) => (
             <div 
               key={index} 
               className="service-card"
-              style={{ animationDelay: `${index * 0.1}s` }}
+              style={{ animationDelay: `${index * 0.05}s` }}
             >
-              <div className="service-icon mb-6">
-                <service.icon className="w-8 h-8 text-primary" />
+              <div className="service-icon mb-5">
+                <service.icon className="w-7 h-7 text-primary" />
               </div>
-              <h3 className="text-xl font-display font-semibold text-foreground mb-3">
+              <h3 className="text-lg font-display font-semibold text-foreground mb-3">
                 {service.title}
               </h3>
               <p className="text-muted-foreground text-sm leading-relaxed">
@@ -64,6 +98,16 @@ const ServicesSection = () => {
               </p>
             </div>
           ))}
+        </div>
+
+        {/* CTA */}
+        <div className="text-center mt-12">
+          <button
+            onClick={scrollToContact}
+            className="btn-primary-glow"
+          >
+            Book a Consultation
+          </button>
         </div>
       </div>
     </section>
