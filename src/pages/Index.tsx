@@ -6,6 +6,7 @@ import ConditionsSection from "@/components/ConditionsSection";
 import WhyChooseSection from "@/components/WhyChooseSection";
 import LocationSection from "@/components/LocationSection";
 import TestimonialsSection from "@/components/TestimonialsSection";
+ import MediaSection from "@/components/MediaSection";
 import FAQSection from "@/components/FAQSection";
 import ContactFormSection from "@/components/ContactFormSection";
 import CTASection from "@/components/CTASection";
@@ -20,6 +21,7 @@ const Index = () => {
       <ServicesSection />
       <ConditionsSection />
       <WhyChooseSection />
+       <MediaSection />
       <LocationSection />
       <TestimonialsSection />
       <FAQSection />

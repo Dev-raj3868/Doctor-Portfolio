@@ -24,6 +24,7 @@ const Navbar = () => {
     { label: "Services", id: "services" },
     { label: "Conditions", id: "conditions" },
     { label: "Why Choose Us", id: "why-choose" },
+    { label: "Media", id: "media" },
     { label: "Testimonials", id: "testimonials" },
     { label: "Contact", id: "contact" },
   ];
